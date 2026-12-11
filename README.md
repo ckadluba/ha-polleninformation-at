@@ -1,6 +1,6 @@
-# Home Assistant Polleninformation.at HACS Custom Integration
+# Home Assistant Polleninformation.at Custom Integration
 
-This [HACS](https://www.hacs.xyz) custom integration enables access to pollen count data from the API of [Österreichischer Polleninformationsdienst (www.polleninformation.at)](https://www.polleninformation.at) in [Home Assistant](https://www.home-assistant.io).
+This Home Assistant custom integration enables access to pollen count data from the API of [Österreichischer Polleninformationsdienst (www.polleninformation.at)](https://www.polleninformation.at) in [Home Assistant](https://www.home-assistant.io).
 
 ## Disclaimer
 
@@ -19,13 +19,9 @@ The authors and contributors accept **NO RESPONSIBILITY** for:
 
 1. Request an API key from [https://www.polleninformation.at/datenschnittstelle/api-key-anfordern](https://www.polleninformation.at/datenschnittstelle/api-key-anfordern).
 
-1. Search for the "Polleninformation.at" integration in the HACS store in Home Assistant and install it or use the following button.
+1. Search for the "Polleninformation.at" integration in the Marketplace in Home Assistant and install it or use the following button.
 
    [![](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=ckadluba&repository=ha-polleninformation-at&category=Integration)
-
-1. Under Settings > Devices and Services, select Add Integration, then search for and add the "Polleninformation.at" integration or use the following button.
-
-   [![](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=polleninformation_at)
 
 1. A configuration dialog opens where you must enter the API key.
    ![Configuration dialog to enter API key](images/configuration_dialog.png)
@@ -109,7 +105,7 @@ as a blueprint.
 
 ### Starting Home Assistant with the Integration in the Dev Container
 
-The Dev Container configuration is based on the official [HACS blueprint integration](https://github.com/ludeeus/integration_blueprint), so the debug procedure and scripts are similar.
+The Dev Container configuration is based on the official [Blueprint integration](https://github.com/ludeeus/integration_blueprint), so the debug procedure and scripts are similar.
 
 
 1. Ensure that you have [created an .env file](#create-environment-file).
